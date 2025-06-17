@@ -242,7 +242,8 @@ export default {
   flex: 0 0 319.6px;
   background: #fff;
   border-radius: 16.8px;
-  padding: 2rem;
+  padding: 15px;
+  margin-bottom: 20px;
 }
 
 .testimonial-content {
@@ -284,11 +285,10 @@ export default {
 }
 
 .testimonial-quote {
-  font-size: 1rem;
-  line-height: 1.6;
-  color: #333;
+  font-size: 18px;
+  line-height: 28px;
+  color: #666666;
   margin: 0;
-  font-style: normal;
 }
 
 /* Controls */
