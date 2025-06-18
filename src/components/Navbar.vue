@@ -206,7 +206,7 @@ export default {
 }
 
 .nav-link:hover {
-  color: #0a0606;
+  color: #2563EB;
 }
 
 .login-btn {
