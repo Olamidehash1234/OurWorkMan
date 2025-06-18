@@ -332,13 +332,34 @@ export default {
 }
 
 /* Responsive Design */
-@media(max-width: 1024px) {
+@media (max-width: 1024px) {
   .testimonials-grid {
     grid-template-columns: repeat(2, 319.6px);
   }
+
+  .testimonials{
+    padding: 60px 0;
+  }
+
+  .testimonials-title{
+    font-size: 24px;
+  }
+
+  .testimonials-subtitle {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .testimonials-track{
+    gap: 24px;
+  }
+
+  .testimonials-container {
+    padding: 0 16px;
+  }
 }
 
-@media screen and (max-width: 768px) {
+@media (max-width: 768px) {
   .testimonials-grid {
     grid-template-columns: 319.6px;
   }

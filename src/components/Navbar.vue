@@ -158,8 +158,8 @@ export default {
   padding: 0;
   z-index: 1000;
   max-width: 1800px;
-  padding-top: 40px;
-  padding-bottom: 40px;
+  padding-top: 30px;
+  padding-bottom: 30px;
   padding-left: 70px;
   padding-right: 80px;
   margin: 0 auto;

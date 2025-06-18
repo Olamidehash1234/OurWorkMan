@@ -1,91 +1,93 @@
 <template>
-  <footer class="footer-container">
-    <div class="footer-main">
-      <div class="footer-top">
-        <div class="footer-content">
-          <div class="footer-logo">
-            <div class="logo-icon">
-              <img src="../assets/icons/Footer/chat.svg" />
+  <div class="container">
+    <footer class="footer-container">
+      <div class="footer-main">
+        <div class="footer-top">
+          <div class="footer-content">
+            <div class="footer-logo">
+              <div class="logo-icon">
+                <img src="../assets/icons/Footer/chat.svg" />
+              </div>
+            </div>
+            <h2 class="footer-title">Keep up with the latest at OurWorkman</h2>
+            <p class="footer-description">
+              Stay informed with the latest updates, news, and happenings at
+              OurWorkMan. Subscribe today.
+            </p>
+          </div>
+          <div class="newsletter-section">
+            <p class="newsletter-title">Subscribe to our newsletter</p>
+            <form class="newsletter-form" @submit.prevent="subscribe">
+              <input
+                type="email"
+                class="email-input"
+                placeholder="Enter your email"
+                v-model="email"
+                required
+              />
+              <button type="submit" class="submit-btn">
+                <img src="../assets/icons/Footer/telegram.svg" />
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <div class="footer-brand">
+            <h3 class="brand-name">OurWorkMan</h3>
+            <p class="brand-tagline">Reliable hands for everyday needs</p>
+          </div>
+          <div class="footer-columns">
+            <div class="footer-column">
+              <h4 class="column-title">Quick Links</h4>
+              <ul class="column-links">
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Career</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4 class="column-title">Support</h4>
+              <ul class="column-links">
+                <li><a href="#">Faqs</a></li>
+                <li><a href="#">Helpline</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4 class="column-title">Legal</h4>
+              <ul class="column-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms and Conditions</a></li>
+                <li><a href="#">Cookies Policy</a></li>
+              </ul>
             </div>
           </div>
-          <h2 class="footer-title">Keep up with the latest at OurWorkman</h2>
-          <p class="footer-description">
-            Stay informed with the latest updates, news, and happenings at
-            OurWorkMan. Subscribe today.
-          </p>
-        </div>
-        <div class="newsletter-section">
-          <p class="newsletter-title">Subscribe to our newsletter</p>
-          <form class="newsletter-form" @submit.prevent="subscribe">
-            <input
-              type="email"
-              class="email-input"
-              placeholder="Enter your email"
-              v-model="email"
-              required
-            />
-            <button type="submit" class="submit-btn">
-              <img src="../assets/icons/Footer/telegram.svg" />
-            </button>
-          </form>
         </div>
       </div>
-    </div>
-
-    <div class="footer-divider"></div>
-
-    <div class="footer-bottom">
-      <div class="footer-links">
-        <div class="footer-brand">
-          <h3 class="brand-name">OurWorkMan</h3>
-          <p class="brand-tagline">Reliable hands for everyday needs</p>
-        </div>
-        <div class="footer-columns">
-          <div class="footer-column">
-            <h4 class="column-title">Quick Links</h4>
-            <ul class="column-links">
-              <li><a href="#">Services</a></li>
-              <li><a href="#">About</a></li>
-              <li><a href="#">Career</a></li>
-            </ul>
-          </div>
-          <div class="footer-column">
-            <h4 class="column-title">Support</h4>
-            <ul class="column-links">
-              <li><a href="#">Faqs</a></li>
-              <li><a href="#">Helpline</a></li>
-              <li><a href="#">Contact</a></li>
-            </ul>
-          </div>
-          <div class="footer-column">
-            <h4 class="column-title">Legal</h4>
-            <ul class="column-links">
-              <li><a href="#">Privacy Policy</a></li>
-              <li><a href="#">Terms and Conditions</a></li>
-              <li><a href="#">Cookies Policy</a></li>
-            </ul>
-          </div>
-        </div>
+    </footer>
+    <div class="footer-bottom-row">
+      <div class="copyright">
+        © 2025 <a href="#">OurWorkman</a> Ltd. All rights reserved.
       </div>
-    </div>
-  </footer>
-  <div class="footer-bottom-row">
-    <div class="copyright">
-      © 2025 <a href="#">OurWorkman</a> Ltd. All rights reserved.
-    </div>
-    <div class="social-links">
-      <a href="#" class="social-link"
-        ><img src="../assets/icons/Footer/facebook.svg"
-      /></a>
-      <a href="#" class="social-link"
-        ><img src="../assets/icons/Footer/youtube.svg"
-      /></a>
-      <a href="#" class="social-link"
-        ><img src="../assets/icons/Footer/linkedin.svg"
-      /></a>
-      <a href="#" class="social-link"
-        ><img src="../assets/icons/Footer/instagram.svg"
-      /></a>
+      <div class="social-links">
+        <a href="#" class="social-link"
+          ><img src="../assets/icons/Footer/facebook.svg"
+        /></a>
+        <a href="#" class="social-link"
+          ><img src="../assets/icons/Footer/youtube.svg"
+        /></a>
+        <a href="#" class="social-link"
+          ><img src="../assets/icons/Footer/linkedin.svg"
+        /></a>
+        <a href="#" class="social-link"
+          ><img src="../assets/icons/Footer/instagram.svg"
+        /></a>
+      </div>
     </div>
   </div>
 </template>
@@ -114,11 +116,16 @@ export default {
 </script>
 
 <style scoped>
+
+.container{
+  max-width: 1800px;
+  margin: 0 auto;
+}
+
+
 .footer-container {
   background: #1c274c;
   border-radius: 30px;
-  max-width: 1800px;
-  margin: 0 auto;
   margin-top: 120px;
   margin-left: 70px;
   margin-right: 80px;
@@ -369,7 +376,7 @@ export default {
 
   .footer-columns {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 40px;
   }
 
@@ -377,7 +384,7 @@ export default {
     min-width: 240px;
   }
 
-  .footer-bottom-row{
+  .footer-bottom-row {
     padding-left: 16px;
     padding-right: 16px;
   }
@@ -410,7 +417,7 @@ export default {
     margin-bottom: 30px;
   }
 
-  .column-links a{
+  .column-links a {
     font-size: 16px;
   }
 
@@ -462,7 +469,7 @@ export default {
   }
 
   .footer-columns {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 30px;
   }
 
@@ -511,6 +518,11 @@ export default {
 
   .footer-divider {
     margin: 0 20px;
+  }
+
+  .footer-columns {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
   }
 
   .footer-bottom {
