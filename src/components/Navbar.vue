@@ -11,13 +11,13 @@
       <!-- Desktop Menu -->
       <ul class="nav-menu" :class="{ active: isMenuOpen }">
         <li class="nav-item">
-          <router-link to="/about" class="nav-link">About</router-link>
+          <router-link to="/" class="nav-link">About</router-link>
         </li>
         <li class="nav-item">
           <router-link to="/service" class="nav-link">Services</router-link>
         </li>
         <li class="nav-item">
-          <router-link to="/become-workman" class="nav-link">Become a Workman</router-link>
+          <router-link to="/" class="nav-link">Become a Workman</router-link>
         </li>
       </ul>
 
@@ -424,10 +424,10 @@ body.menu-open {
   overflow: hidden;
 }
 
-.router-link-active {
+/* .router-link-active {
   color: #2563eb;
   font-weight: 600;
-}
+} */
 
 .nav-logo a {
   text-decoration: none;
