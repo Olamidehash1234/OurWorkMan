@@ -23,10 +23,10 @@
 
       <div class="buttons">
         <div>
-          <a href="#" class="login-btn">Login</a>
+          <a href="#" class="login-btn" @click.prevent="openLogin">Login</a>
         </div>
         <div>
-          <a href="#" class="signup-btn">Sign up</a>
+          <a href="#" class="signup-btn" @click.prevent="openSignup">Sign up</a>
         </div>
       </div>
 
@@ -71,21 +71,23 @@
         <li><router-link to="/about" @click="closeMenu">About</router-link></li>
         <li><router-link to="/service" @click="closeMenu">Services</router-link></li>
         <li><router-link to="/become-workman" @click="closeMenu">Become a Workman</router-link></li>
-        <router-link to="/login" @click="closeMenu">Login</router-link>
-        <router-link to="/signup">
-          <button class="mobile-signup-btn" @click="closeMenu">Sign up</button>
-        </router-link>
+        <a href="#" @click.prevent="openLogin">Login</a>
+        <a href="#" @click.prevent="openSignup">
+          <button class="mobile-signup-btn">Sign up</button>
+        </a>
       </ul>
     </div>
   </nav>
 </template>
 
 <script>
-import { ref, onMounted, onUnmounted } from "vue";
+import { ref, onMounted, onUnmounted, inject } from "vue";
 
 export default {
   name: "Navbar",
   setup() {
+    const openLoginModal = inject('openLoginModal')
+    const openSignupModal = inject('openSignupModal')
     const isMenuOpen = ref(false);
     const isScrolled = ref(false);
 
@@ -144,6 +146,8 @@ export default {
       isScrolled,
       toggleMenu,
       closeMenu,
+      openLogin: openLoginModal,
+      openSignup: openSignupModal
     };
   },
 };

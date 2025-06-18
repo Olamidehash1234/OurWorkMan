@@ -3,9 +3,10 @@
     <div class="container">
       <!-- Left Text Content -->
       <div class="text-side">
-        <button class="tag">
-          <img src="../../assets/icons/Home/gps.svg" alt="" /> Why OurWorkMan?
-        </button>
+        <div class="testimonials-badge">
+          <img src="../../assets/icons/Home/gps.svg" />
+          <span>Why OurWorkMan?</span>
+        </div>
         <h2>Why Choose <span>OurWorkMan</span></h2>
         <p>
           We’re not just another handyman platform — we’re built for trust,
@@ -81,18 +82,19 @@
   max-width: 377px;
 }
 
-.text-side .tag {
-  display: flex;
-  font-size: 14px;
-  background-color: #ffffff;
-  border: 1px solid #CBD5E1;
-  padding: 8px;
-  border-radius: 999px;
-  padding: 0.25rem 0.75rem;
-  width: fit-content;
-  cursor: default;
+.testimonials-badge {
+  display: inline-flex;
   align-items: center;
-  gap: 4px;
+  background: white;
+  border: 0.5px solid #CBD5E1;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  color: #666;
+  font-size: 14px;
+  gap: 0.5rem;
+  width:fit-content;
 }
 
 .text-side h2 {

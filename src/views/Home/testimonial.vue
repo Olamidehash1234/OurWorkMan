@@ -196,6 +196,7 @@ export default {
   display: inline-flex;
   align-items: center;
   background: white;
+  border: 0.5px solid #CBD5E1;
   padding: 0.5rem 1rem;
   border-radius: 25px;
   font-weight: 500;

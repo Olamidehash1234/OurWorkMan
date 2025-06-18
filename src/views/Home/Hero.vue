@@ -2,8 +2,10 @@
   <section class="hero-section">
     <div class="hero-content">
       <div class="text-content">
-        <p class="subtext"><img src="../../assets/icons/Home/globe.svg" alt=""> 
-          Home help, only a click away</p>
+        <div class="testimonials-badge">
+          <img src="../../assets/icons/Home/globe.svg" />
+          <span>Home help, only a click away</span>
+        </div>
         <h1 class="main-heading">
           Book Trusted <span class="highlight">Workmen</span><br />
           for Any Job — <span class="bold">Instantly.</span>
@@ -45,18 +47,19 @@
   flex-direction: column;
 }
 
-.subtext {
-  font-size: 14px;
-  background-color: #FFFFFF;
-  padding: 8px;
-  font-weight: 500;
-  margin-bottom: 20px;
-  border-radius: 25px;
-  color: #4A4A4A;
-  display: flex;
+.testimonials-badge {
+  display: inline-flex;
   align-items: center;
-  gap: 8px;
-  width: fit-content;
+  background: white;
+  border: 0.5px solid #CBD5E1;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  color: #666;
+  font-size: 14px;
+  gap: 0.5rem;
+  width:fit-content;
 }
 
 .main-heading {

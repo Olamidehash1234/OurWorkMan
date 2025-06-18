@@ -3,9 +3,10 @@
     <div class="container">
       <!-- Top Section: Tag + Heading -->
       <div class="top-text">
-        <button class="tag">
-          <img src="../../assets/icons/Home/hand.svg" alt="" /> How it works
-        </button>
+        <div class="testimonials-badge">
+          <img src="../../assets/icons/Home/hand.svg" />
+          <span>How it works</span>
+        </div>
         <h2>Getting Started is Easy</h2>
       </div>
 
@@ -96,26 +97,26 @@
   gap: 0.75rem;
 }
 
-.tag {
-  display: flex;
-  font-size: 14px;
-  background-color: #ffffff;
-  border: 1px solid #CBD5E1;
-  padding: 8px;
-  border-radius: 999px;
-  padding: 0.25rem 0.75rem;
-  width: fit-content;
-  cursor: default;
-  margin: 0 auto;
-  margin-bottom: 10px;
+.testimonials-badge {
+  display: inline-flex;
   align-items: center;
-  gap: 4px;
+  background: white;
+  border: 0.5px solid #CBD5E1;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-weight: 500;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  color: #666;
+  font-size: 14px;
+  gap: 0.5rem;
+  width:fit-content;
 }
 
 h2 {
   font-size: 38px;
   font-weight: 600;
-  margin-bottom: 40px;
+  margin-bottom: 50px;
 }
 
 .content-grid {

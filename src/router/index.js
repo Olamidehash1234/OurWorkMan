@@ -1,34 +1,35 @@
-import { createRouter, createWebHistory } from 'vue-router'
-import MainLayout from '../layouts/MainLayout.vue'
-import Home from '../views/Home/index.vue'
+import { createRouter, createWebHistory } from "vue-router";
+import MainLayout from "../layouts/MainLayout.vue";
+import Home from "../views/Home/index.vue";
+import Services from "../views/auth/Services.vue";
 
 const routes = [
   {
-    path: '/',
+    path: "/",
     component: MainLayout,
     children: [
       {
-        path: '',
-        name: 'home',
-        component: Home
+        path: "",
+        name: "home",
+        component: Home,
       },
       {
-        path: 'service',
-        name: 'service',
-        component: () => import('../views/Service/index.vue')
+        path: "/services",
+        name: "services",
+        component: Services,
       },
-    //   {
-    //     path: 'about',
-    //     name: 'about',
-    //     component: () => import('../views/About/index.vue')
-    //   }
-    ]
-  }
-]
+      {
+        path: "service",
+        name: "service",
+        component: () => import("../views/Service/index.vue"),
+      },
+    ],
+  },
+];
 
 const router = createRouter({
   history: createWebHistory(),
-  routes
-})
+  routes,
+});
 
-export default router
+export default router;

@@ -3,7 +3,7 @@
     <Whychoose />
     <works />
     <Testimonial/>
-    <service />
+    <services />
 </template>
 
 <script>
