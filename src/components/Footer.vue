@@ -24,7 +24,9 @@
               v-model="email"
               required
             />
-            <button type="submit" class="submit-btn"><img src="../assets/icons/Footer/telegram.svg"></button>
+            <button type="submit" class="submit-btn">
+              <img src="../assets/icons/Footer/telegram.svg" />
+            </button>
           </form>
         </div>
       </div>
@@ -68,16 +70,24 @@
     </div>
   </footer>
   <div class="footer-bottom-row">
-        <div class="copyright">
-          © 2025 <a href="#">OurWorkman</a> Ltd. All rights reserved.
-        </div>
-        <div class="social-links">
-          <a href="#" class="social-link"><img src="../assets/icons/Footer/facebook.svg"></a>
-          <a href="#" class="social-link"><img src="../assets/icons/Footer/youtube.svg"></a>
-          <a href="#" class="social-link"><img src="../assets/icons/Footer/linkedin.svg"></a>
-          <a href="#" class="social-link"><img src="../assets/icons/Footer/instagram.svg"></a>
-        </div>
-      </div>
+    <div class="copyright">
+      © 2025 <a href="#">OurWorkman</a> Ltd. All rights reserved.
+    </div>
+    <div class="social-links">
+      <a href="#" class="social-link"
+        ><img src="../assets/icons/Footer/facebook.svg"
+      /></a>
+      <a href="#" class="social-link"
+        ><img src="../assets/icons/Footer/youtube.svg"
+      /></a>
+      <a href="#" class="social-link"
+        ><img src="../assets/icons/Footer/linkedin.svg"
+      /></a>
+      <a href="#" class="social-link"
+        ><img src="../assets/icons/Footer/instagram.svg"
+      /></a>
+    </div>
+  </div>
 </template>
 
 <script>
@@ -163,7 +173,7 @@ export default {
 .footer-description {
   font-size: 16px;
   line-height: 28px;
-  color: #CBD5E1;
+  color: #cbd5e1;
   margin: 0;
 }
 
@@ -222,7 +232,7 @@ export default {
 
 .footer-divider {
   height: 0.5px;
-  background: #CBD5E1;
+  background: #cbd5e1;
   margin: 0 70px;
 }
 
@@ -251,7 +261,7 @@ export default {
 
 .brand-tagline {
   font-size: 16px;
-  color: #CBD5E1;
+  color: #cbd5e1;
   margin: 0;
 }
 
@@ -277,7 +287,7 @@ export default {
 }
 
 .column-links a {
-  color: #CBD5E1;
+  color: #cbd5e1;
   text-decoration: none;
   font-size: 16px;
   line-height: 28px;
@@ -305,7 +315,7 @@ export default {
 }
 
 .copyright a {
-  color: #2563EB;
+  color: #2563eb;
   text-decoration: none;
 }
 
@@ -335,6 +345,12 @@ export default {
 
 /* Responsive Design */
 @media (max-width: 1024px) {
+  .footer-container {
+    margin-top: 60px;
+    margin-left: 16px;
+    margin-right: 16px;
+    border-radius: 20px;
+  }
   .footer-main {
     padding: 50px 40px 40px;
   }
@@ -352,17 +368,28 @@ export default {
   }
 
   .footer-columns {
-    gap: 60px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
   }
 
   .email-input {
     min-width: 240px;
   }
+
+  .footer-bottom-row{
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .social-links {
+    gap: 70px;
+  }
 }
 
 @media (max-width: 768px) {
   .footer-container {
-    border-radius: 15px;
+    border-radius: 20px;
   }
 
   .footer-main {
@@ -380,7 +407,11 @@ export default {
   .footer-top {
     flex-direction: column;
     gap: 40px;
-    margin-bottom: 50px;
+    margin-bottom: 30px;
+  }
+
+  .column-links a{
+    font-size: 16px;
   }
 
   .footer-content {
@@ -391,10 +422,6 @@ export default {
     width: 100%;
   }
 
-  .email-input {
-    min-width: auto;
-  }
-
   .footer-links {
     flex-direction: column;
     gap: 40px;
@@ -402,7 +429,7 @@ export default {
   }
 
   .footer-columns {
-    gap: 40px;
+    gap: 37px;
   }
 
   .footer-bottom-row {
@@ -419,6 +446,11 @@ export default {
 @media (max-width: 640px) {
   .footer-main {
     padding: 30px 25px 25px;
+    border-radius: 27px;
+  }
+
+  .footer-logo {
+    margin-bottom: 20px;
   }
 
   .footer-divider {
@@ -430,38 +462,51 @@ export default {
   }
 
   .footer-columns {
-    flex-direction: column;
+    grid-template-columns: 1fr 1fr;
     gap: 30px;
   }
 
   .newsletter-form {
-    flex-direction: column;
-    gap: 15px;
+    flex-direction: row;
+    gap: 0px;
+    width: 100%;
   }
 
   .email-input {
-    border-radius: 25px;
+    border-radius: 25px 0 0 25px;
   }
 
   .submit-btn {
-    border-radius: 25px;
-    padding: 16px 20px;
+    border-radius: 0 25px 25px 0;
+    padding: 12px 20px;
+  }
+
+  .submit-btn img {
+    width: 24px;
+    height: 24px;
   }
 
   .footer-title {
-    font-size: 22px;
+    font-size: 24px;
+    line-height: 30px;
+    margin-bottom: 18px;
+  }
+
+  .footer-description {
+    font-size: 14px;
+    line-height: 28px;
   }
 
   .logo-icon {
-    width: 45px;
-    height: 45px;
+    width: 60px;
+    height: 60px;
     font-size: 20px;
   }
 }
 
 @media (max-width: 480px) {
   .footer-main {
-    padding: 25px 20px 20px;
+    padding: 25px 20px 10px;
   }
 
   .footer-divider {
@@ -469,20 +514,21 @@ export default {
   }
 
   .footer-bottom {
-    padding: 20px 20px;
+    padding: 50px 20px;
+    padding-bottom: 2px;
   }
 
   .footer-top {
-    gap: 30px;
+    gap: 10px;
     margin-bottom: 40px;
   }
 
   .footer-links {
-    margin-bottom: 30px;
+    margin-bottom: 0px;
   }
 
   .footer-title {
-    font-size: 20px;
+    font-size: 24px;
   }
 
   .brand-name {
@@ -490,17 +536,24 @@ export default {
   }
 
   .column-title {
-    font-size: 16px;
+    font-size: 14px;
   }
 
   .social-links {
-    gap: 12px;
+    gap: 19.2px;
+    margin: 0 auto;
+    margin-bottom: 10px;
   }
 
   .social-link {
-    width: 36px;
-    height: 36px;
+    width: 38.4px;
+    height: 38.4px;
     font-size: 14px;
+  }
+
+  .social-link img {
+    width: 24px;
+    height: 24px;
   }
 }
 </style>
