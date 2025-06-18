@@ -96,9 +96,14 @@ export default {
 }
 
 /* Responsive Design */
-@media screen and (max-width: 768px) {
+@media (max-width: 768px) {
   .services {
     padding: 3rem 0;
+  }
+
+  .services-left{
+    display: flex;
+    gap: 12px;
   }
   
   .services-container {
@@ -108,38 +113,39 @@ export default {
   }
   
   .services-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
     gap: 2rem;
   }
   
   .services-column {
-    gap: 1rem;
+    gap: 24px;
   }
   
   .services-title {
-    font-size: 1.25rem;
+    font-size: 20px;
   }
   
   .service-link {
-    font-size: 0.9rem;
+    font-size: 16px;
   }
 }
 
-@media screen and (max-width: 480px) {
+@media (max-width: 480px) {
   .services-container {
     padding: 0 1rem;
   }
   
   .services-title {
-    font-size: 1.125rem;
+    font-size: 20px;
   }
   
   .services-subtitle {
-    font-size: 0.9rem;
+    font-size: 20px;
   }
   
   .service-link {
-    font-size: 0.85rem;
+    font-size: 16px;
+    line-height: 25px;
   }
 }
 </style>

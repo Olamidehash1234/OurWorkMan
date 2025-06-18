@@ -171,7 +171,7 @@ h2 {
 }
 
 .step-text p {
-  font-size: 18px !important;
+  font-size: 18px;
   color: #666666;
   line-height: 27px;
 }
@@ -215,34 +215,47 @@ h2 {
 
 /* Responsive */
 @media (max-width: 1024px) {
+
+  .getting-started {
+    padding: 0 16px;
+    margin-top: 80px;
+    margin-bottom: 60px;
+  }
+
+  .testimonials-badge{
+    margin-bottom: 0px !important;
+  }
+
+  h2{
+    margin-bottom: 20px;
+    font-size:24px;
+  }
+
   .content-grid {
-    height: auto; /* Reset height on mobile */
+    height: auto;
     grid-template-columns: 1fr;
   }
 
   .image-side {
-    height: 500px; /* Keep image height on mobile */
-  }
-  
-  .steps-side,
-  .steps-list,
-  .cta-buttons {
-    align-items: center;
+    height: auto; 
   }
 
-  .step {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
+  .steps-list{
+    gap:26px;
+    margin-bottom: 30px;
   }
 
-  .step-text h3 {
-    margin-top: 0.5rem;
+  .steps h3{
+    font-size: 20px;
+  }
+
+  .step-text p{
+    font-size: 16px;
+    line-height: 21px;
   }
 
   .cta-buttons {
     grid-template-columns: 1fr; /* Stack buttons on mobile */
-    max-width: 400px; /* Limit width on mobile */
     width: 100%;
   }
 }

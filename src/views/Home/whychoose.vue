@@ -156,9 +156,16 @@
 
 /* Responsive Design */
 @media (max-width: 1024px) {
+
+  .why-choose{
+    margin-top: 60px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
   .container {
     grid-template-columns: 1fr;
-    text-align: center;
+    /* text-align: center; */
   }
 
   .text-side {
@@ -168,23 +175,40 @@
   .features-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+  .feature-box {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .text-side{
+    margin: 0 auto;
+    margin-bottom: 20px;
+  }
+
+  .text-side h2 {
+    font-size: 24px;
+    text-align: center;
+    line-height: 24px;
+  }
+
+  .text-side p {
+    font-size: 16px;
+    text-align: center;
+    line-height: 24px;
+  }
+
+  .testimonials-badge {
+    margin-bottom: 0px;
+  }
 }
 
 @media (max-width: 640px) {
   .features-grid {
     grid-template-columns: 1fr;
   }
-
-  .feature-box {
-    align-items: center;
-  }
-
   .feature-box img {
     margin-bottom: 0.5rem;
-  }
-
-  .text-side h2 {
-    font-size: 1.75rem;
   }
 }
 </style>

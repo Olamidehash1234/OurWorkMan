@@ -86,7 +86,6 @@
 .button-group {
   display: flex;
   gap: 48px;
-  flex-wrap: wrap;
 }
 
 .btn {
@@ -119,15 +118,24 @@
 
 .image-content img {
   width: 100%;
-  /* max-width: 480px; */
-  /* height: auto; */
-  /* border-radius: 1rem; */
 }
 
 /* Responsive Styles */
 @media (max-width: 1024px) {
+
+  .hero-section {
+    padding: 0 16px;
+  }
+
   .main-heading {
-    font-size: 2rem;
+    font-size: 31px;
+    line-height: 39px;
+  }
+
+  .description {
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 40px;
   }
 }
 
@@ -137,15 +145,21 @@
     text-align: center;
   }
 
-  .text-content,
-  .button-group {
-    align-items: center;
-    justify-content: center;
+   .button-group{
+    flex-direction: column;
+    order: 2;
+    gap: 16px;
+    width: 100%;
+  }
+
+  .testimonials-badge {
+    margin: 0 auto;
+    margin-bottom: 20px;
   }
 
   .image-content img {
     max-width: 100%;
-    margin-top: 2rem;
+    /* margin-top: 2rem; */
   }
 }
 </style>
